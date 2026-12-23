@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://waltonhoney.com
+Sitemap: https://waltonhoney.com/sitemap.xml
