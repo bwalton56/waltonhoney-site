@@ -26,7 +26,7 @@
 </url>
 <url>
 <loc>https://waltonhoney.com/honey-and-soap</loc>
-<lastmod>2026-12-25T21:54:40.947Z</lastmod>
+<lastmod>2026-12-26T13:17:35.248Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -39,6 +39,12 @@
 <url>
 <loc>https://waltonhoney.com/pollinator-planting-guide</loc>
 <lastmod>2026-12-24T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://waltonhoney.com/seasonal-calendar</loc>
+<lastmod>2026-12-26T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
