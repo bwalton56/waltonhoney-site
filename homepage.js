@@ -26,7 +26,15 @@
       if (prev) prev.disabled = index === 0;
       dots.forEach(function (dot, n) {
         dot.setAttribute("aria-current", n === index ? "true" : "false");
-        dot.className = "h-2.5 w-2.5 rounded-full transition " + (n === index ? "bg-ink" : "bg-ink/25");
+        dot.className = "inline-flex h-11 w-11 items-center justify-center";
+        var mark = dot.querySelector(".dot");
+        if (!mark) {
+          dot.textContent = "";
+          mark = document.createElement("span");
+          mark.setAttribute("aria-hidden", "true");
+          dot.appendChild(mark);
+        }
+        mark.className = "dot h-2.5 w-2.5 rounded-full transition " + (n === index ? "bg-ink" : "bg-ink/25");
       });
     }
     if (prev) prev.addEventListener("click", function () { show(index - 1); });
