@@ -23,13 +23,8 @@
         child.remove();
       }
     });
-    if (!hero.querySelector("[data-hero-mark]")) {
-      var mark = document.createElement("div");
-      mark.className = "mx-auto flex max-w-6xl justify-center px-5 pt-4 sm:px-8";
-      mark.setAttribute("data-hero-mark", "1");
-      mark.innerHTML = '<img src="/mark.jpg" alt="" width="48" height="48" style="width:48px;height:48px" decoding="async"/>';
-      hero.insertBefore(mark, hero.firstChild);
-    }
+    var dupMark = hero.querySelector("[data-hero-mark], div.mx-auto.flex.max-w-6xl.justify-center.px-5.pt-4");
+    if (dupMark && dupMark.querySelector('img[src="/mark.jpg"]')) dupMark.remove();
     var photo = hero.querySelector('img[src*="apiary-sunset"]');
     if (photo) {
       photo.setAttribute("fetchpriority", "high");

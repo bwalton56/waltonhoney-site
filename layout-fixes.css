@@ -1,0 +1,162 @@
+/* Layout fixes for Apple HIG tap targets, heading scale, grid, and reading width. */
+
+#hero-title {
+  font-size: 2.5rem;
+  line-height: 1.15;
+}
+@media (min-width: 640px) {
+  #hero-title {
+    font-size: 3.75rem;
+    line-height: 1.12;
+  }
+}
+
+footer a.inline-flex,
+footer a.min-h-10,
+footer a.min-h-11 {
+  min-height: 2.75rem;
+  min-width: 2.75rem;
+}
+
+@media (min-width: 1024px) {
+  header nav[aria-label="Primary"] > a,
+  header nav[aria-label="Primary"] > div > a {
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+  }
+}
+
+main p a,
+main li a {
+  padding-block: 6px;
+}
+main p > a:only-child,
+main li > a:only-child {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+}
+
+a.standalone-tap,
+a[href*="lakevalleyseed.com"] {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+}
+
+.ml-form-embedWrapper .form-control,
+.ml-form-embedWrapper button.primary {
+  min-height: 44px;
+}
+.ml-form-embedWrapper label:has(input[type="checkbox"]) {
+  min-height: 44px !important;
+  display: flex !important;
+  align-items: center !important;
+}
+.ml-form-embedWrapper .ml-form-embedContent h4,
+.ml-form-embedWrapper .ml-form-embedContent p {
+  display: none;
+}
+
+[aria-label="Photos from our apiary"] button[aria-label="Previous photo"],
+[aria-label="Photos from our apiary"] button[aria-label="Next photo"] {
+  height: 2.75rem;
+  width: 2.75rem;
+}
+[aria-label="Photos from our apiary"] button[aria-label^="Go to photo"] {
+  display: inline-flex;
+  height: 2.75rem;
+  width: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+}
+[aria-label="Photos from our apiary"] button[aria-label^="Go to photo"] .dot {
+  display: block;
+  height: 0.625rem;
+  width: 0.625rem;
+  border-radius: 9999px;
+  background: rgb(28 22 14 / 0.25);
+}
+[aria-label="Photos from our apiary"] button[aria-label^="Go to photo"][aria-current="true"] .dot {
+  background: rgb(28 22 14);
+}
+
+details.faq-item {
+  border-bottom: 1px solid var(--color-line, #e4d8c4);
+}
+details.faq-item summary {
+  cursor: pointer;
+  list-style: none;
+}
+details.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+details.faq-item summary::after {
+  content: "";
+  float: right;
+  width: 0.55rem;
+  height: 0.55rem;
+  margin-top: 0.7rem;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+details.faq-item[open] summary::after {
+  margin-top: 0.95rem;
+  transform: rotate(225deg);
+}
+
+details.sources-block {
+  margin-top: 1.5rem;
+}
+details.sources-block > summary {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+@media (min-width: 1024px) {
+  /* One desktop grid: reading pages share the max-w-6xl left edge (x=176 at 1440). */
+  main .mx-auto.max-w-3xl {
+    max-width: 72rem;
+  }
+  main .mx-auto.max-w-3xl p,
+  main .mx-auto.max-w-3xl li,
+  main .mx-auto.max-w-3xl h1,
+  main .mx-auto.max-w-3xl h2,
+  main .mx-auto.max-w-3xl h3,
+  main .mx-auto.max-w-3xl blockquote,
+  main .mx-auto.max-w-3xl figcaption,
+  main .mx-auto.max-w-3xl dt,
+  main .mx-auto.max-w-3xl dd {
+    max-width: 66ch;
+  }
+
+  /* Left-align Our story with the rest of the homepage grid. */
+  #story > div.mx-auto.grid {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: start;
+  }
+  #story > div.mx-auto.grid > p:first-child {
+    writing-mode: horizontal-tb;
+    transform: none;
+    rotate: none;
+  }
+}
+
+@media (max-width: 767px) {
+  footer details.footer-group {
+    border-top: 1px solid rgb(28 22 14 / 0.12);
+    padding-top: 0.25rem;
+  }
+  footer details.footer-group > summary {
+    cursor: pointer;
+    min-height: 2.75rem;
+    display: flex;
+    align-items: center;
+    list-style: none;
+  }
+  footer details.footer-group > summary::-webkit-details-marker {
+    display: none;
+  }
+}
