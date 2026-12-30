@@ -160,3 +160,29 @@ details.sources-block > summary {
     display: none;
   }
 }
+
+/* Lake Valley Seed affiliate banner on the planting guide. */
+a.lake-valley-banner,
+a.lake-valley-banner[href*="lakevalleyseed.com"] {
+  display: block;
+  width: 100%;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  overflow: hidden;
+  border-radius: 1.5rem;
+  border: 1px solid rgb(28 22 14 / 0.15);
+}
+a.lake-valley-banner picture,
+a.lake-valley-banner img.lake-valley-banner-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+a.lake-valley-banner img.lake-valley-banner-img {
+  aspect-ratio: 1 / 1;
+}
+@media (min-width: 640px) {
+  a.lake-valley-banner img.lake-valley-banner-img {
+    aspect-ratio: 1333 / 417;
+  }
+}
